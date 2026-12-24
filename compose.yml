@@ -1,0 +1,4 @@
+services:
+    example-cxx-xmake:
+        build: .
+        image: example-cxx-xmake
